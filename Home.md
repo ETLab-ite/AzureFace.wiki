@@ -1,6 +1,6 @@
 Welcome to the AzureFace wiki!
 
-[教學參考](https://docs.microsoft.com/zh-tw/azure/cognitive-services/face/quickstarts/client-libraries?tabs=windows&pivots=programming-language-csharp)
+[教學參考](https://docs.microsoft.com/zh-tw/azure/cognitive-services/face/quickstarts/client-libraries?tabs=windows&pivots=programming-language-csharp)，以及[原始範例程式碼的 Github 倉庫](https://github.com/Azure-Samples/cognitive-services-quickstart-code/blob/master/dotnet/Face/FaceQuickstart.cs)
 
 # 開發注意事項
 
@@ -14,3 +14,27 @@ Welcome to the AzureFace wiki!
 ![dll 檔位置圖示](./image/FaceDll.png)
 
 ![Import New Asset 位置圖示](./image/ImportNewAsset.png)
+
+## 金鑰(Manage Keys) 與 端點(Endpoint)
+
+* Request URL
+
+https://{endpoint}/face/v1.0/identify
+
+* Request headers
+
+<table>
+    <tr>
+        <td>Key</td>
+        <td>Value</td>
+    </tr>
+    <tr>
+        <td>Content-Type</td>
+        <td>Media type of the body sent to the API.</td>
+    </tr>
+    <tr>
+        <td>Ocp-Apim-Subscription-Key</td>
+        <td>Subscription key which provides access to this API. Found in your Cognitive Services accounts.</td>
+    </tr>    
+</table>
+
