@@ -38,3 +38,12 @@ https://{endpoint}/face/v1.0/identify
     </tr>    
 </table>
 
+## C# 的 async 與 [UnityAsync](https://github.com/muckSponge/UnityAsync)
+
+Unity 基於要簡化線程之間的依賴關係，只允許在主線程上操作，若想要達到類似效果可以使用協程(IEnumerator/Coroutine)來達成。
+
+但"協程"不是真正的多線程，而是在"主線程"和"協程"之間不斷切換，切換時間點為"協程"中使用 yield return 的時候。
+
+當然還是可以使用 C# 本身的多線程，但只能用於讀取檔案等和 Unity 物件操作無關的項目上。
+
+UnityAsync 基於 Unity 本身的協程，模仿多線程的使用。
